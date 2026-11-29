@@ -1,0 +1,11 @@
+services:
+  moontv-core:
+    image: ghcr.io/digitalpartty/moontvplus:latest
+    container_name: moontv-core
+    restart: unless-stopped
+    ports:
+      - '127.0.0.1:3000:3000'
+    env_file:
+      - .env
+    volumes:
+      - /opt/moontv/data:/app/.data
