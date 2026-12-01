@@ -8,4 +8,4 @@ services:
     env_file:
       - .env
     volumes:
-      - /opt/moontv/data:/app/.data
+      - /data/docker/moontv:/app/.data
